@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ristorante Pizzeria Al Camino – Foligno</title>
+  <meta name="description" content="Ristorante Pizzeria Al Camino a Foligno. Pizza al metro, carni alla brace, piatti tipici regionali, dolci fatti in casa. Sala cerimonie fino a 200 posti." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">🔥</span>
+        <span class="logo-text">Al <strong>Camino</strong></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">Chi Siamo</a>
+        <a href="#menu">Menu</a>
+        <a href="#services">Servizi</a>
+        <a href="#gallery">Galleria</a>
+        <a href="#contact" class="nav-cta">Prenota</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Apri menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-pre">Ristorante Pizzeria · Foligno dal 1992</p>
+      <h1 class="hero-title">Il gusto autentico<br /><em>di casa nostra</em></h1>
+      <p class="hero-sub">Pizza al metro, carni alla brace e piatti tipici regionali.<br />Un'esperienza culinaria nel cuore dell'Umbria.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">Scopri il Menu</a>
+        <a href="#contact" class="btn btn-outline">Prenota un Tavolo</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scorri</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- STRIP INFO -->
+  <section class="info-strip">
+    <div class="strip-container">
+      <div class="strip-item">
+        <div class="strip-icon">🕐</div>
+        <div>
+          <strong>Orari</strong>
+          <span>Tutti i giorni 19:00 – 01:00</span>
+        </div>
+      </div>
+      <div class="strip-divider"></div>
+      <div class="strip-item">
+        <div class="strip-icon">📍</div>
+        <div>
+          <strong>Dove siamo</strong>
+          <span>Via Garibaldi, 34 – Foligno (PG)</span>
+        </div>
+      </div>
+      <div class="strip-divider"></div>
+      <div class="strip-item">
+        <div class="strip-icon">📞</div>
+        <div>
+          <strong>Prenota</strong>
+          <span>0742 354 871 · 0742 354 903</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHI SIAMO -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <div class="img-card img-card--main">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=80" alt="Interno del ristorante" />
+          </div>
+          <div class="img-card img-card--secondary">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&q=80" alt="Piatti del ristorante" />
+          </div>
+          <div class="about-badge">
+            <span class="badge-num">30+</span>
+            <span class="badge-label">anni di passione</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="section-label">Chi Siamo</p>
+          <h2 class="section-title">Una cucina<br />di cuore e tradizione</h2>
+          <p class="about-desc">Nel centro storico di Foligno, il Ristorante Pizzeria Al Camino è da oltre trent'anni un punto di riferimento per chi cerca sapori autentici in un'atmosfera calda e familiare.</p>
+          <p class="about-desc">Dai nostri antipasti a buffet fino ai dolci fatti in casa, ogni piatto racconta una storia. Siamo attenti alle esigenze di tutti: il menu propone opzioni per celiaci, vegetariani e vegani.</p>
+          <div class="about-features">
+            <div class="feature-pill">✓ Antipasti a buffet</div>
+            <div class="feature-pill">✓ Pizza al metro</div>
+            <div class="feature-pill">✓ Carni alla brace</div>
+            <div class="feature-pill">✓ Dolci fatti in casa</div>
+            <div class="feature-pill">✓ Opzioni vegane & GF</div>
+            <div class="feature-pill">✓ Giardino estivo</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">La Nostra Cucina</p>
+        <h2 class="section-title">Il Menu</h2>
+        <p class="section-sub">Prodotti freschi, ricette tradizionali e qualcosa per tutti i gusti.</p>
+      </div>
+
+      <div class="menu-tabs">
+        <button class="tab-btn active" data-tab="antipasti">Antipasti</button>
+        <button class="tab-btn" data-tab="pizza">Pizza</button>
+        <button class="tab-btn" data-tab="secondi">Secondi</button>
+        <button class="tab-btn" data-tab="dolci">Dolci</button>
+      </div>
+
+      <div class="menu-panel active" id="tab-antipasti">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Buffet di Antipasti</h4>
+              <p>Selezione di affettati, bruschette, verdure grigliate e formaggi locali</p>
+            </div>
+            <span class="menu-price">a volontà</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Bruschetta al Pomodoro</h4>
+              <p>Pane abbrustolito, pomodoro fresco, basilico e olio extravergine</p>
+            </div>
+            <span class="menu-price">€ 5</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Tagliere Umbro</h4>
+              <p>Salumi tipici umbri, norcineria e formaggi affinati</p>
+            </div>
+            <span class="menu-price">€ 12</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Supplì e Crostini</h4>
+              <p>Supplì di riso al pomodoro e crostini con fegatini di pollo</p>
+            </div>
+            <span class="menu-price">€ 7</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="tab-pizza">
+        <div class="menu-grid">
+          <div class="menu-item featured">
+            <div class="menu-item-info">
+              <h4>Pizza al Metro <span class="badge-new">Specialità</span></h4>
+              <p>La nostra firma: scegli i tuoi gusti e noi portiamo un metro di bontà al tavolo</p>
+            </div>
+            <span class="menu-price">da € 18/metro</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Margherita</h4>
+              <p>Pomodoro San Marzano, fior di latte, basilico fresco</p>
+            </div>
+            <span class="menu-price">€ 8</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Diavola</h4>
+              <p>Pomodoro, mozzarella, salame piccante</p>
+            </div>
+            <span class="menu-price">€ 10</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Quattro Stagioni</h4>
+              <p>Pomodoro, mozzarella, funghi, carciofi, olive, prosciutto</p>
+            </div>
+            <span class="menu-price">€ 12</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="tab-secondi">
+        <div class="menu-grid">
+          <div class="menu-item featured">
+            <div class="menu-item-info">
+              <h4>Carni alla Brace <span class="badge-new">Specialità</span></h4>
+              <p>Selezione di tagli pregiati cotti alla brace secondo la tradizione umbra</p>
+            </div>
+            <span class="menu-price">da € 15</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Bistecca di Chianina</h4>
+              <p>Taglio pregiato, cotto al punto giusto con erbe aromatiche</p>
+            </div>
+            <span class="menu-price">€ 22</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Agnello alla Scottadito</h4>
+              <p>Costolette d'agnello grigliate con rosmarino e limone</p>
+            </div>
+            <span class="menu-price">€ 18</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Strozzapreti al Tartufo</h4>
+              <p>Pasta fresca con crema di tartufo nero di Norcia</p>
+            </div>
+            <span class="menu-price">€ 14</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="tab-dolci">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Tiramisù della Casa</h4>
+              <p>La ricetta originale, preparata ogni giorno dalla nostra pasticcera</p>
+            </div>
+            <span class="menu-price">€ 6</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Panna Cotta ai Frutti di Bosco</h4>
+              <p>Panna cotta artigianale con coulis di frutti di bosco freschi</p>
+            </div>
+            <span class="menu-price">€ 6</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Crostata di Ricotta</h4>
+              <p>Frolla fatta in casa con ripieno di ricotta e scorza di limone</p>
+            </div>
+            <span class="menu-price">€ 5</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Gelato Artigianale</h4>
+              <p>Selezione di gusti artigianali, cambia ogni giorno</p>
+            </div>
+            <span class="menu-price">€ 5</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header section-header--light">
+        <p class="section-label">Quello che offriamo</p>
+        <h2 class="section-title">I Nostri Servizi</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🎉</div>
+          <h3>Cerimonie & Banchetti</h3>
+          <p>Sala da 200 posti per matrimoni, compleanni, comunioni, cresime ed eventi aziendali. Menù personalizzato su richiesta.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">💼</div>
+          <h3>Cene di Lavoro</h3>
+          <p>Sale riservate per pranzi e cene aziendali in un ambiente elegante e discreto nel cuore di Foligno.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🌿</div>
+          <h3>Giardino Estivo</h3>
+          <p>Sala giardino attrezzata per la stagione estiva: cena all'aperto in un'oasi di verde e tranquillità.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">⚽</div>
+          <h3>Serate Sport</h3>
+          <p>Guarda le partite di calcio e gli eventi sportivi in compagnia, con la nostra pizza al metro e un buon bicchiere di vino.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🌱</div>
+          <h3>Menu Inclusivo</h3>
+          <p>Proposte pensate per celiaci, vegetariani e vegani. Perché a tavola deve sentirsi a casa chiunque.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🎵</div>
+          <h3>Serate Musicali</h3>
+          <p>Intrattenimento dal vivo nella nostra sala eventi: serate a tema, musica live e tanto buon umore.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">I nostri momenti</p>
+        <h2 class="section-title">Galleria</h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&q=80" alt="Pizza al metro" />
+          <div class="gallery-overlay"><span>Pizza al Metro</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700&q=80" alt="Sala del ristorante" />
+          <div class="gallery-overlay"><span>La Nostra Sala</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=700&q=80" alt="Atmosfera serale" />
+          <div class="gallery-overlay"><span>Atmosfera Serale</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=700&q=80" alt="Carni alla brace" />
+          <div class="gallery-overlay"><span>Carni alla Brace</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700&q=80" alt="Antipasti" />
+          <div class="gallery-overlay"><span>Antipasti</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=700&q=80" alt="Dolci fatti in casa" />
+          <div class="gallery-overlay"><span>Dolci della Casa</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="section-label">Vieni a trovarci</p>
+          <h2 class="section-title">Prenota il tuo Tavolo</h2>
+          <p class="contact-desc">Chiamaci o scrivici per riservare il tuo posto. Siamo aperti tutti i giorni, anche nei festivi.</p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <strong>Indirizzo</strong>
+                <span>Via Garibaldi, 34<br />06034 Foligno (PG)</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div>
+                <strong>Telefono</strong>
+                <span><a href="tel:0742354871">0742 354 871</a><br /><a href="tel:0742354903">0742 354 903</a></span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">✉️</div>
+              <div>
+                <strong>Email</strong>
+                <span><a href="mailto:info@alcaminopizzeria.it">info@alcaminopizzeria.it</a></span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">🕐</div>
+              <div>
+                <strong>Orari</strong>
+                <span>Tutti i giorni<br />19:00 – 01:00</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="parking-note">
+            <span>🅿️</span>
+            <p>Parcheggio disponibile: Piazza della Repubblica, Via Mazzini, Largo Carducci, Viale Marconi</p>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contactForm">
+            <h3>Invia una richiesta</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Nome</label>
+                <input type="text" id="name" name="name" placeholder="Il tuo nome" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Telefono</label>
+                <input type="tel" id="phone" name="phone" placeholder="Il tuo numero" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="la@tuaemail.it" required />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="date">Data</label>
+                <input type="date" id="date" name="date" />
+              </div>
+              <div class="form-group">
+                <label for="guests">N° Persone</label>
+                <select id="guests" name="guests">
+                  <option value="">Seleziona</option>
+                  <option>1-2</option>
+                  <option>3-4</option>
+                  <option>5-8</option>
+                  <option>9-15</option>
+                  <option>16+</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Note</label>
+              <textarea id="message" name="message" rows="4" placeholder="Richieste speciali, allergie, occasione..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Invia Richiesta</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <div class="map-section">
+    <iframe
+      src="https://www.openstreetmap.org/export/embed.html?bbox=12.693%2C42.951%2C12.718%2C42.961&layer=mapnik&marker=42.9559%2C12.7026"
+      width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+      title="Mappa Ristorante Al Camino – Foligno">
+    </iframe>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">
+            <span class="logo-icon">🔥</span>
+            <span class="logo-text">Al <strong>Camino</strong></span>
+          </a>
+          <p>Ristorante Pizzeria nel cuore di Foligno. Sapori autentici, atmosfera familiare, aperto tutti i giorni.</p>
+          <a href="https://www.facebook.com" target="_blank" rel="noopener" class="social-link" aria-label="Facebook">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+        </div>
+        <div class="footer-links">
+          <h4>Navigazione</h4>
+          <ul>
+            <li><a href="#about">Chi Siamo</a></li>
+            <li><a href="#menu">Il Menu</a></li>
+            <li><a href="#services">Servizi</a></li>
+            <li><a href="#gallery">Galleria</a></li>
+            <li><a href="#contact">Contatti</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Contatti</h4>
+          <ul>
+            <li><a href="tel:0742354871">0742 354 871</a></li>
+            <li><a href="tel:0742354903">0742 354 903</a></li>
+            <li><a href="mailto:info@alcaminopizzeria.it">info@alcaminopizzeria.it</a></li>
+            <li>Via Garibaldi, 34 – Foligno (PG)</li>
+            <li>Aperto tutti i giorni 19:00 – 01:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Ristorante Pizzeria Al Camino – P.IVA 02156740546</p>
+        <p>Sito realizzato a scopo dimostrativo</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
